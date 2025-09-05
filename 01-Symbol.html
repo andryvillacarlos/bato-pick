@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        
+       }
+
+       body{
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        padding: 30px;
+       }
+
+       .title-h1{
+        font-family: 'poppins',sans-serif;
+        font-size: 60px;
+        color: red;
+       }
+
+       .images-first{
+        display: flex;
+        justify-content: space-between;
+        flex-direction: row;
+        align-items: center;
+        margin-bottom: 20px;
+        
+       }
+
+       .img-1{
+        filter: drop-shadow(0px 0px 10px rgba(41, 237, 19, 0.6));
+        transform: rotate(90deg);
+        animation: animation-name 1s infinite;
+        
+       }
+
+       .img-2{
+        transform: scaleX(-1) rotate(90deg); 
+        animation: animation-name1 1s infinite;
+        filter: drop-shadow(0px 0px 10px rgba(225, 11, 11, 0.6));
+      }
+
+      @keyframes animation-name {
+    0% {
+        transform: rotate(20deg);
+      
+    }
+
+    
+    25% {
+        /* Ending styles */
+        transform: rotate(30deg);
+    }
+
+    50% {
+        transform: rotate(90deg);
+    }
+
+    
+    75% {
+        /* Ending styles */
+        transform: rotate(30deg);
+    }
+    
+    100%{
+        transform: rotate(20deg);
+    }
+
+
+}
+
+
+@keyframes animation-name1 {
+    0% {
+        transform: scaleX(-1) rotate(10deg);  /* Keep scaleX(-1) and change rotation */
+    }
+
+    25% {
+        transform: scaleX(-1) rotate(20deg);
+    }
+
+    50% {
+        transform: scaleX(-1) rotate(90deg);
+    }
+
+    75% {
+        transform: scaleX(-1) rotate(20deg);
+    }
+
+    100% {
+        transform: scaleX(-1) rotate(10deg);
+    }
+}
+
+
+.btn-sec{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+
+.btn{
+    padding: 10px 20px;
+    font-size: 17px;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: .8s;
+    box-shadow: 0px 4px 4px #3a3939;
+}
+
+.btn:hover{
+    opacity: .8;
+}
+
+.btn1{
+    background-color: #0400ff;
+
+}
+
+.btn2{
+    background-color: #ff0000;
+
+}
+
+.btn3{
+    background-color: #1e8d27f9;
+
+}
+
+.reset{
+    background-color: #b0942e;
+
+}
+
+.auto-play{
+    background-color: #ff00ae;
+
+}
+
+.ground{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.ground .div1{
+    border: 1px solid #0400ff;
+    height: 200px;
+    width: 230px;
+}
+
+.ground .div1 h1{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.ground .div2{
+    border: 1px solid #ff0000;
+    height: 200px;
+    width: 230px;
+}
+
+.ground .div2 h1{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.align{
+    text-align: center;
+    font-size: 20px;
+}
+
+.rock-img{
+    width: 100px;
+    height: 100px;
+    transform: rotate(90deg);
+}
+
+.paper-img{
+    width: 100px;
+    height: 100px;
+    transform: rotate(80deg);
+}
+
+.scissor-img{
+    width: 100px;
+    height: 100px;
+    transform:scaleY(-1) rotate(180deg);
+    
+}
+
+.rock-img-flip, .paper-img-flip, .scissor-img-flip{
+    width: 100px;
+    height: 100px;
+    transform: scaleX(-1) rotate(90deg); 
+}
+
+.label-2{
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.resulta{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.div1,.div2{
+    box-shadow: 0px 5px 5px #3a3939;
+}
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+    <h1 class="title-h1">Bato Bato Pick!!</h1>
+    <div class="images-first">
+      
+        <div class="halo">
+            <h3 class="label-2">Player Pick</h3>
+        <div class="first-image">
+            
+         <img src="fist.png" alt="" class="img-1">
+        </div>
+        </div>
+        <div class="halo">
+        <h3 class="label-2">Computer Pick</h3>
+        <div class="first-image-2">
+           
+            <img src="fist.png" alt="" class="img-2">
+        </div>
+    </div>
+    </div>
+    <div class="btn-sec">
+    <button class="btn1 btn">Rock</button>
+    <button class="btn2 btn">Paper</button>
+    <button class="btn3 btn">Scissor</button>
+    <button class="reset btn">Reset</button>
+    <button class="auto-play btn">Auto Play</button>
+    </div>
+    <div class="ground">
+        <div class="div1">
+           <h1>Result</h1>
+        <p class="resulta align"></p>
+            </div>
+        <div class="div2">
+            <h1>Score</h1>
+            <p class="score align"></p>
+           
+        </div>
+                
+    </div>
+  
+    
+    
+   
+   
+</div>
+    
+   <script>
+   let score = JSON.parse(localStorage.getItem('score')) || {
+      win: 0,
+      lose: 0,
+      tie: 0
+  };
+  
+  const playerPick = document.querySelector('.sp1');
+  const pickComputer = document.querySelector('.sp2');
+  const display_score = document.querySelector('.score');
+  const btn1 = document.querySelector('.btn1');
+  const btn2 = document.querySelector('.btn2');
+  const btn3 = document.querySelector('.btn3');
+  const reset = document.querySelector('.reset');
+  const auto_Play = document.querySelector('.auto-play');
+  const first_image = document.querySelector('.first-image');
+  const display_resulta = document.querySelector('.resulta');
+  const first_image2 = document.querySelector('.first-image-2');
+  
+  
+ 
+  function computerPick() {
+      const pick = ['Rock', 'Scissor', 'Paper'];
+      const random_index = Math.floor(Math.random() * 3);
+      return pick[random_index];
+  }
+
+
+  function userPick(pick,computerPick){
+      let result = '';
+   
+      if(pick === 'rock'){
+        first_image.innerHTML = `<img src="rock hand.png" alt="" class="rock-img">`;
+        if(computerPick === 'Rock'){
+            result = 'Tie';
+        first_image2.innerHTML = `<img src="rock hand.png" alt="" class="rock-img-flip">`;
+        }
+      
+        else if(computerPick === 'Paper'){
+            result = 'Lose';
+            first_image2.innerHTML = `<img src="paper hand.png" alt="" class="paper-img-flip">`;
+        }
+        else if(computerPick === 'Scissor'){
+            result = 'Win';
+            first_image2.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img-flip">`;
+        }
+      }else if(pick === 'paper'){
+        first_image.innerHTML = `<img src="paper hand.png" alt="" class="paper-img">`;
+        if(computerPick === 'Rock'){
+            result = 'Win';
+            first_image2.innerHTML = `<img src="rock hand.png" alt="" class="rock-img-flip">`;
+        }
+        else if(computerPick === 'Paper'){
+            result = 'Tie';
+            first_image2.innerHTML = `<img src="paper hand.png" alt="" class="paper-img-flip">`;
+         }
+        else if(computerPick === 'Scissor'){
+            result = 'Lose';
+            first_image2.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img-flip">`;
+        }
+      }
+      if(pick === 'scissor'){
+        first_image.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img">`;
+        if(computerPick === 'Rock'){result = 'Lose';
+        first_image2.innerHTML = `<img src="rock hand.png" alt="" class="rock-img-flip">`;
+        }
+        else if(computerPick === 'Paper'){result = 'Win';
+        first_image2.innerHTML = `<img src="paper hand.png" alt="" class="paper-img-flip">`;
+        }
+        else if(computerPick === 'Scissor'){
+            result = 'Tie';
+            first_image2.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img-flip">`;
+        }
+      }
+
+      if(result === 'Win') score.win++;
+      else if(result === 'Lose') score.lose++;
+      else if(result === 'Tie') score.tie++;
+
+     
+      
+      display_resulta.innerHTML = result;
+      display_score.innerHTML = `Win : ${score.win}  Lose : ${score.lose} Tie : ${score.tie}`;
+      saveStorage();
+
+
+  }
+  
+  
+  clickingButton();
+
+ 
+
+  function clickingButton() {
+    let i = 0;
+    let btnValid;
+      btn1.addEventListener('click', () => {
+        btnValid = setTimeout(() => {
+       userPick('rock', computerPick());
+  }, 3000);
+  first_image.innerHTML = `<img src="fist.png" alt="" class="img-1">`;
+  first_image2.innerHTML = `<img src="fist.png" alt="" class="img-2">`;
+ }); 
+
+  
+      btn2.addEventListener('click', () => {
+        btnValid = setTimeout(() => {
+       userPick('paper', computerPick());
+  }, 3000);
+  first_image.innerHTML = `<img src="fist.png" alt="" class="img-1">`;
+  first_image2.innerHTML = `<img src="fist.png" alt="" class="img-2">`;
+      });
+  
+      btn3.addEventListener('click', () => {
+        
+        btnValid = setTimeout(() => {
+       userPick('scissor', computerPick());
+  }, 3000);
+  first_image.innerHTML = `<img src="fist.png" alt="" class="img-1">`;
+  first_image2.innerHTML = `<img src="fist.png" alt="" class="img-2">`;
+      });
+  
+      reset.addEventListener('click', () => {
+          score.win = 0;
+          score.lose = 0;
+          score.tie = 0;
+          display_score.innerHTML = `Win : ${score.win}  Lose : ${score.lose} Tie : ${score.tie}`;
+          localStorage.removeItem('score');
+      });
+  
+      let interValid;
+      let autoValid;
+      auto_Play.addEventListener('click', () => {
+          // Declare variable for setInterval
+          if (auto_Play.innerHTML === 'Auto Play') {
+              auto_Play.innerHTML = 'Stop Playing';
+              interValid = setInterval(() => {
+                autoValid = setTimeout(()=>{
+                    autoPlay(); 
+                },3000);
+                first_image.innerHTML = `<img src="fist.png" alt="" class="img-1">`;
+                first_image2.innerHTML = `<img src="fist.png" alt="" class="img-2">`;
+              }, 4000);
+             
+          } else if (auto_Play.innerHTML === 'Stop Playing') {
+              auto_Play.innerHTML = 'Auto Play'; // Reset the button text
+              clearInterval(interValid); // Stop the interval
+              
+              if (autoValid) clearTimeout(autoValid);
+          }
+      });
+  }
+
+  function autoPlay() {
+      let result = '';
+      const pick1 = ['rock', 'paper', 'scissor'];
+      const pick2 = ['rock', 'paper', 'scissor'];
+  
+      const randomPick1 = Math.floor(Math.random() * 3);
+      const randomPick2 = Math.floor(Math.random() * 3);
+  
+      const player_Pick = pick1[randomPick1];
+      const computerPick = pick2[randomPick2];
+  
+    
+  
+      if (player_Pick === 'rock' && computerPick === 'rock') {
+          result = 'Tie';
+          first_image.innerHTML = `<img src="rock hand.png" alt="" class="rock-img">`;
+          first_image2.innerHTML = `<img src="rock hand.png" alt="" class="rock-img-flip">`;
+      } else if (player_Pick === 'rock' && computerPick === 'paper') {
+          result = 'Lose';
+          first_image.innerHTML = `<img src="rock hand.png" alt="" class="rock-img">`;
+          first_image2.innerHTML = `<img src="paper hand.png" alt="" class="paper-img-flip">`;
+      } else if (player_Pick === 'rock' && computerPick === 'scissor') {
+          result = 'Win';
+          first_image.innerHTML = `<img src="rock hand.png" alt="" class="rock-img">`;
+          first_image2.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img-flip">`;
+      } else if (player_Pick === 'paper' && computerPick === 'rock') {
+          result = 'Win';
+          first_image.innerHTML = `<img src="paper hand.png" alt="" class="paper-img">`;
+          first_image2.innerHTML = `<img src="rock hand.png" alt="" class="rock-img-flip">`;
+      } else if (player_Pick === 'paper' && computerPick === 'paper') {
+          result = 'Tie';
+          first_image.innerHTML = `<img src="paper hand.png" alt="" class="paper-img">`;
+          first_image2.innerHTML = `<img src="paper hand.png" alt="" class="paper-img-flip">`;
+      } else if (player_Pick === 'paper' && computerPick === 'scissor') {
+          result = 'Lose';
+          first_image.innerHTML = `<img src="paper hand.png" alt="" class="paper-img">`;
+          first_image2.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img-flip">`;
+
+      } else if (player_Pick === 'scissor' && computerPick === 'rock') {
+          result = 'Lose';
+          first_image.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img">`;
+          first_image2.innerHTML = `<img src="rock hand.png" alt="" class="rock-img-flip">`;
+
+
+      } else if (player_Pick === 'scissor' && computerPick === 'scissor') { 
+          result = 'Tie';
+          first_image.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img">`;
+          first_image2.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img-flip">`;
+      } else if (player_Pick === 'scissor' && computerPick === 'paper') {
+          result = 'Win';
+          first_image.innerHTML = `<img src="scissor hand.png" alt="" class="scissor-img">`;
+          first_image2.innerHTML = `<img src="paper hand.png" alt="" class="paper-img-flip">`;
+
+      }
+
+      
+  
+      if (result === 'Win') score.win++;
+      else if (result === 'Lose') score.lose++;
+      else if (result === 'Tie') score.tie++;
+      
+      display_resulta.innerHTML = result;
+      display_score.innerHTML = `Win : ${score.win}  Lose : ${score.lose} Tie : ${score.tie}`;
+    
+      saveStorage();
+  }
+  
+ function saveStorage() {
+      localStorage.setItem('score', JSON.stringify(score));
+  }
+</script>
+  
+</body>
+</html>
